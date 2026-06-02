@@ -1,0 +1,85 @@
+/* .info-panel {
+  position: fixed;
+  top: 80px;
+  left: 20px;
+  width: 350px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+} */
+
+/* .info-panel {
+  position: fixed;
+  top: 80px;
+  left: 20px;
+
+  width: 380px;
+  max-height: 80vh;
+
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  scrollbar-width: thin;
+} */
+
+.info-panel {
+  position: fixed;
+  top: 80px;
+  left: 20px;
+
+  width: 380px;
+  max-height: 80vh;
+
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  /* Hide scrollbar */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+.info-panel::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+.info-panel::h2{
+  color: #0ded00;
+}
+.close-btn {
+  float: right;
+  border: none;
+  background: red;
+  color: white;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.info-panel::-webkit-scrollbar {
+  width: 8px;
+}
+
+.info-panel::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.info-panel::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.info-panel::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

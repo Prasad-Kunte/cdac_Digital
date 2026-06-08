@@ -13,6 +13,7 @@ export default function CameraDebugger({ cameraControlsRef }) {
     //   y: camera.position.y.toFixed(2),
     //   z: camera.position.z.toFixed(2),
     // });
+    
 
     // console.log("Rotation:", {
     //   x: camera.rotation.x.toFixed(2),
@@ -25,6 +26,9 @@ export default function CameraDebugger({ cameraControlsRef }) {
     //   y: target.y.toFixed(2),
     //   z: target.z.toFixed(2),
     // });
+
+    // console.log("Position:"+camera.position.x.toFixed(2)+","+camera.position.y.toFixed(2)+","+camera.position.z.toFixed(2));
+    // console.log("Target:"+target.x.toFixed(2)+","+target.y.toFixed(2)+","+target.z.toFixed(2));
   });
 
   return null;

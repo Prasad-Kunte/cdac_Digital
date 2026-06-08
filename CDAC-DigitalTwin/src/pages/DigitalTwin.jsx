@@ -19,6 +19,7 @@ import CameraDebugger from "../components/CameraDebugger";
 import EditableSphere from "../components/EditableSphere";
 import { useEffect } from 'react';
 import BigTerrain from "../components/BigTerrain";
+import WASDControls from "../components/WASDControls";
 
 
 
@@ -79,6 +80,9 @@ useEffect(() => {
 <CameraDebugger
   cameraControlsRef={cameraControlsRef}
 />
+<WASDControls
+  cameraControlsRef={cameraControlsRef}
+/>
    <WeatherClouds
 
             setCloudCoverage={setCloudCoverage}
@@ -116,14 +120,24 @@ useEffect(() => {
         <Cdac
           // modelPath="/models/building2.fbx"
           // modelPath="/models/C-DAC_Shawn.fbx"
-          modelPath="/models/C-DAC_Shawn3.fbx"
+          // modelPath="/models/cdac 1.fbx"
+          modelPath="/models/cdac juhu Variant 3 13.fbx"
+          // modelPath="/models/C-DAC_Shawn3.fbx"
+          // modelPath="/models/cdac juhu Variant 1.fbx"
+          // modelPath="/models/cdac juhu 4.fbx"
+          position={[25, 0, 25]}
+           scale={0.01} 
           // modelPath="/models/C-DAC_Shawn2.fbx"
           // modelPath="/models/building1.fbx"
           // modelPath="/models/serverRoom.fbx"
           // modelPath="/models/building.fbx"
-          position={[0, 2, 0]}
+          // position={[0, 2, 0]}
+          //  scale={0.015}   // <-- model size
+          //  scale={0.1}   // <-- model size
           // position={[0, 2, 16.5]}
           setSelectedBuilding={setSelectedBuilding}
+          rotation={[0, Math.PI , 0]} // 180° Y-axis
+          // rotation={[0, 0, 0]} // 90° Y-axis
           cdacinfo={{
             name: "CDAC Mumbai",
             id: "CDAC001",
@@ -219,7 +233,7 @@ useEffect(() => {
   Overview
 </button>
 <button
-     style={{
+ style={{
     background: "transparent",
     color: "white",
     border: "1px solid white",
@@ -229,18 +243,32 @@ useEffect(() => {
   }}
   onClick={() =>
     cameraControlsRef.current?.setLookAt(
-      1.28, 1.60, -15.04, // camera position
-      0.22, 1.28, -16.15,      // target
-      true          // smooth transition
+      43.95,10.00,60.60,
+      23.95,0.00,40.60,
+      true
     )
   }
-//   {
-//     "x": "-2.82",
-//     "y": "-1.13",
-//     "z": "-2.85"
-// }
 >
-  Server Room
+  Building
+</button>
+<button
+ style={{
+    background: "transparent",
+    color: "white",
+    border: "1px solid white",
+    padding: "8px 12px",
+    borderRadius: "6px",
+    cursor: "pointer",
+  }}
+  onClick={() =>
+    cameraControlsRef.current?.setLookAt(
+      42.66,2.57,18.96,
+      14.90,-2.18,29.31,
+      true
+    )
+  }
+>
+  CDAC
 </button>
 
 
@@ -256,8 +284,8 @@ useEffect(() => {
   }}
   onClick={() =>
     cameraControlsRef.current?.setLookAt(
-      -0.31, 1.48, 2.54, // camera position
-      -0.38, 1.47, 2.48,      // target
+      22.20,1.86,18.91, // camera position
+      -10.55,-10.56,51.55,      // target
       true          // smooth transition
     )
   }
@@ -271,6 +299,32 @@ useEffect(() => {
 </button>
 
 <button
+     style={{
+    background: "transparent",
+    color: "white",
+    border: "1px solid white",
+    padding: "8px 12px",
+    borderRadius: "6px",
+    cursor: "pointer",
+  }}
+  onClick={() =>
+    cameraControlsRef.current?.setLookAt(
+      20.50,3.00,3.29, // camera position
+      -8.65,-25.83,-27.15,      // target
+      true          // smooth transition
+    )
+  }
+//   {
+//     "x": "-2.82",
+//     "y": "-1.13",
+//     "z": "-2.85"
+// }
+>
+  Server Room
+</button>
+
+
+<button
  style={{
     background: "transparent",
     color: "white",
@@ -281,8 +335,8 @@ useEffect(() => {
   }}
   onClick={() =>
     cameraControlsRef.current?.setLookAt(
-      -7.9, 4.05, 15.58, // camera position
-      -2.94, -0.47, -0.77,     // target
+      9.35,4.99,58.15, // camera position
+      49.25,-23.25,17.37,     // target
       true          // smooth transition
     )
 
@@ -301,8 +355,8 @@ useEffect(() => {
   }}
   onClick={() =>
     cameraControlsRef.current?.setLookAt(
-      -8.22, 4.26, 17.03, // camera position
-      -1.88, -1.64, -0.07,      // target
+      9.70,5.10,63.75, // camera position
+      49.60,-23.14,22.97,      // target
       true          // smooth transition
     )
 
@@ -310,44 +364,7 @@ useEffect(() => {
 >
   Desk 2
 </button>
-<button
- style={{
-    background: "transparent",
-    color: "white",
-    border: "1px solid white",
-    padding: "8px 12px",
-    borderRadius: "6px",
-    cursor: "pointer",
-  }}
-  onClick={() =>
-    cameraControlsRef.current?.setLookAt(
-      20, 10, 20,
-      0, 0, 0,
-      true
-    )
-  }
->
-  Building
-</button>
-<button
- style={{
-    background: "transparent",
-    color: "white",
-    border: "1px solid white",
-    padding: "8px 12px",
-    borderRadius: "6px",
-    cursor: "pointer",
-  }}
-  onClick={() =>
-    cameraControlsRef.current?.setLookAt(
-      -50, 25, 60,
-      10, 0, 10,
-      true
-    )
-  }
->
-  CDAC
-</button>
+
 
 <button
  style={{
@@ -360,8 +377,8 @@ useEffect(() => {
   }}
   onClick={() =>
     cameraControlsRef.current?.setLookAt(
-      -9.30, 3.98, 19.26,
-      -5.94, 2.65, 16.44,
+      4.27, 6.01, 71.77,
+      44.17, -22.22, 30.99,
       true
     )
   }
